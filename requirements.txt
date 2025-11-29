@@ -1,0 +1,4 @@
+streamlit
+backtesting
+yfinance
+pandas
