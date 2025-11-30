@@ -23,6 +23,8 @@ Run the Streamlit app:
 streamlit run app.py
 ```
 
+The application should open automatically in your default web browser. If not, open [http://localhost:8501](http://localhost:8501) manually.
+
 Adjust parameters in the sidebar and click "Run Backtest".
 
 ## Files
